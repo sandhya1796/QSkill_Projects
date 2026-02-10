@@ -1,0 +1,121 @@
+📘 PROJECT REPORT
+Matrix Operations Tool using Python & NumPy
+
+
+1️⃣ Introduction
+
+Matrix operations are an important part of mathematics and programming, especially in data science and machine learning.
+This project is a Matrix Operations Tool developed using Python and NumPy.
+
+The application allows the user to input matrices and perform different matrix operations in a simple and user-friendly way using the command line.
+
+2️⃣ Objective of the Project
+
+The main objectives of this project are:
+
+To understand how matrices work in Python
+
+To learn how to use the NumPy library
+
+To perform basic matrix operations
+
+To write clean and modular Python code
+
+To handle errors like invalid matrix sizes
+
+3️⃣ Tools and Technologies Used
+
+Programming Language: Python
+
+Library: NumPy
+
+Editor: VS Code
+
+Platform: Windows
+
+4️⃣ Project Description
+
+The Matrix Operations Tool is a console-based application.
+The user first enters the number of rows and columns and then provides matrix values.
+
+Each matrix operation is written in a separate Python file, which makes the code easy to understand and manage.
+
+Operations included in the project:
+
+Matrix Addition
+
+Matrix Subtraction
+
+Matrix Multiplication
+
+Matrix Division (element-wise)
+
+Matrix Transpose
+
+Matrix Determinant
+
+The program also checks conditions such as:
+
+Same matrix dimensions for addition, subtraction, and division
+
+Valid dimensions for multiplication
+
+Square matrix requirement for determinant
+
+If an operation is not possible, the program shows a clear message instead of crashing.
+
+5️⃣ Project Structure
+Matrix Operations Tool/
+│
+├── main.py
+├── addition.py
+├── subtraction.py
+├── multiplication.py
+├── division.py
+├── transpose.py
+└── determinant.py
+
+
+main.py handles user input and displays output
+
+Other files handle individual matrix operations
+
+6️⃣ Sample Output
+
+Displays Matrix A and Matrix B
+
+Shows results for each operation
+
+Displays messages when an operation is not possible
+(example: multiplication or determinant for invalid matrices)
+
+7️⃣ Key Features
+
+User-defined matrix input
+
+Modular and well-organized code
+
+Uses NumPy for efficient computation
+
+Proper error handling
+
+Simple and beginner-friendly
+
+8️⃣ Learning Outcome
+
+From this project, I learned:
+
+How to work with matrices in Python
+
+How to use NumPy for matrix operations
+
+How to organize code using multiple files
+
+How to handle runtime errors properly
+
+How to write clean and readable Python programs
+
+9️⃣ Conclusion
+
+The Matrix Operations Tool successfully performs various matrix operations using Python and NumPy.
+The project helped me improve my understanding of matrix concepts, Python programming, and modular code design.

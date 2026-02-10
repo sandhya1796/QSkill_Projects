@@ -1,0 +1,83 @@
+HOUSE PRICE PREDICTION PROJECT REPORT
+===================================
+
+1. Project Title
+----------------
+House Price Prediction Using Machine Learning
+
+2. Domain
+---------
+Python Development / Machine Learning
+
+3. Objective
+------------
+The objective of this project is to predict the price of a house based on different features such as area, number of bedrooms, quality of the house, and garage capacity using a machine learning model.
+
+4. Dataset Used
+---------------
+The dataset is taken from Kaggle (House Prices – Advanced Regression Techniques).
+File used: train.csv
+
+The dataset contains 1460 rows and 81 columns.
+The target variable is SalePrice.
+
+5. Tools and Technologies Used
+------------------------------
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib (for visualization)
+- Scikit-learn
+
+6. Project Methodology
+----------------------
+Step 1: Load the dataset using Pandas  
+Step 2: Perform basic data exploration (head, shape, columns)  
+Step 3: Separate independent variables (X) and dependent variable (y)  
+Step 4: Select numerical features only  
+Step 5: Handle missing values using fillna(0)  
+Step 6: Split the dataset into training and testing data  
+Step 7: Train a Linear Regression model  
+Step 8: Evaluate the model using R² score  
+Step 9: Predict house prices for new input values  
+
+7. Machine Learning Model Used
+------------------------------
+Linear Regression
+
+Linear Regression is used to find the relationship between house features and house prices.
+
+8. Model Evaluation
+-------------------
+The model achieved an R² score of approximately 0.83.
+This means the model explains about 83% of the variance in house prices.
+
+9. Visualization
+----------------
+Visualizations were added to understand:
+- Distribution of house prices
+- Relationship between area and sale price
+- Correlation between important numerical features
+
+Matplotlib was used for plotting graphs.
+
+10. Sample Prediction (Live Result)
+-----------------------------------
+When new house details such as area, quality, bedrooms, and garage capacity are entered,
+the model predicts the house price instantly.
+
+Example Output:
+Predicted House Price: 202265 (approx.)
+
+11. Conclusion
+--------------
+The House Price Prediction project successfully predicts house prices using a Linear Regression model. The project demonstrates basic machine learning workflow including data preprocessing, model training, evaluation, and prediction.
+
+12. Future Scope
+----------------
+- Use advanced models like Random Forest or XGBoost
+- Improve feature selection
+- Create a web application using Flask or Streamlit
+- Allow real-time user input through a UI
+
